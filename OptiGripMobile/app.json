@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "OptiGrip",
+    "slug": "optigrip-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "optigrip",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "OptiGrip uses the camera to scan documents and support handwriting guidance."
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.optigrip.assistive",
+      "permissions": [
+        "CAMERA",
+        "BLUETOOTH",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.optigrip.assistive",
+      "infoPlist": {
+        "NSCameraUsageDescription": "OptiGrip uses the camera for reading and writing assistance.",
+        "NSBluetoothAlwaysUsageDescription": "OptiGrip connects to the OptiGrip Raspberry Pi hub."
+      }
+    },
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.100:8000"
+    }
+  }
+}
