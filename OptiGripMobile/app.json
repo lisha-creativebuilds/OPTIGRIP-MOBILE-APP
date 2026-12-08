@@ -12,6 +12,17 @@
         {
           "cameraPermission": "OptiGrip uses the camera to scan documents and support handwriting guidance."
         }
+      ],
+      "expo-router",
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
       ]
     ],
     "android": {
@@ -21,7 +32,9 @@
         "BLUETOOTH",
         "BLUETOOTH_SCAN",
         "BLUETOOTH_CONNECT",
-        "ACCESS_FINE_LOCATION"
+        "ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "ios": {
@@ -32,7 +45,10 @@
       }
     },
     "extra": {
-      "apiBaseUrl": "http://192.168.1.100:8000"
+      "apiBaseUrl": "http://192.168.1.100:8000",
+      "eas": {
+        "projectId": "aa813d56-3bab-4da1-927b-85b6e665336c"
+      }
     }
   }
 }
